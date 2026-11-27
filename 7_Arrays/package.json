@@ -1,0 +1,12 @@
+{
+  "name": "op-labs-arrays",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions to four JavaScript array exercises",
+  "scripts": {
+    "test": "node --test Exercises/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
