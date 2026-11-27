@@ -1,0 +1,12 @@
+{
+  "name": "op-labs-higher-order-functions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions to three JavaScript higher-order function exercises",
+  "scripts": {
+    "test": "node --test Exercises/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
