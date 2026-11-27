@@ -1,0 +1,12 @@
+{
+  "name": "op-labs-iteration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions to seven JavaScript iteration exercises",
+  "scripts": {
+    "test": "node --test Exercises/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
