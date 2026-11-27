@@ -1,0 +1,12 @@
+{
+  "name": "op-labs-composition",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions to two JavaScript composition exercises",
+  "scripts": {
+    "test": "node --test Exercises/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
