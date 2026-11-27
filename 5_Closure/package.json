@@ -1,0 +1,12 @@
+{
+  "name": "op-labs-closure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions to two JavaScript closure exercises",
+  "scripts": {
+    "test": "node --test Exercises/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
